@@ -22,11 +22,14 @@ Flux 和 Mono 之间可以进行转换。对一个 Flux 序列进行计数操作
 ### <T> Flux<T> defer(Supplier<? extends Publisher<T>> supplier)
 这个方法提供了一种惰性策略，发布者不会一开始发布消息，直到订阅者创建实例
 ![](https://upload-images.jianshu.io/upload_images/2360355-eccbd4521203c9e0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/640/format/webp)
-类型参数：
-T - 发布者发布或订阅者接受的类型
-参数：
-supplier - 一个发布者的供应者，当订阅的时候回调
-返回：一个惰性的Flux
+类型参数：<br/>
+T - 发布者发布或订阅者接受的类型<br/>
+参数：<br/>
+supplier - 一个发布者的供应者，当订阅的时候回调<br/>
+返回：一个惰性的Flux<br/>
+
+fromCallable()、fromCompletionStage()、fromFuture()、fromRunnable()和 fromSupplier()：分别从 Callable、CompletionStage、CompletableFuture、Runnable 和 Supplier 中创建 Mono<br/>
+
 
 
 
