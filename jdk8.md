@@ -13,3 +13,6 @@ x -> 2 * x  <br/>
   
 // 5. 接受一个 string 对象,并在控制台打印,不返回任何值(看起来像是返回void) <br/> 
 (String s) -> System.out.print(s) <br/>
+## :: 用法 (类名：：方法名 )  
+  1 person -> person.getAge();  等于  Person：：getAge <br/>
+  2 new HashMap<>() 等于 HsahMap :: new <br/>
