@@ -34,7 +34,7 @@ fromCallable()、fromCompletionStage()、fromFuture()、fromRunnable()和 fromSu
 1.Mono.defer(() ->{ return Mono.fromCallable(() -> clientResources.socketAddressResolver().resolve((redisURI)));}<br/>
 2.socketAddressSupplier.doOnError(socketAddressFuture::completeExceptionally).doOnNext(socketAddressFuture::complete).subscribe(xxx,xxxx);<br/>
 调用顺序：MonoDefer#subscribe  ---> MonoCallable#subscribe --->Operators#complete--->FluxPeek.PeekSubscriber#onNext  --->执行subscribe自定义逻辑<br/>
-
+ --->订阅后触发回调函数Callable，然后调用doOnNext方法，最后触发subscribe自定义逻辑
 
 
 
